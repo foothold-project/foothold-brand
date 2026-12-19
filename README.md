@@ -8,6 +8,8 @@ FOOTHOLD is the shared visual and verbal system for a terrain-adaptive quadruped
 
 > Find your next foothold.
 
+Project: [live app](https://app.foothold-project.dev) · [research log](https://foothold-project.vercel.app) · [GitHub organization](https://github.com/foothold-project) · main repository [foothold-go2](https://github.com/foothold-project/foothold-go2)
+
 **TARGET VISION** — `시뮬레이터에서 천 번 넘어지고, 현장에서는 넘어지지 않는다.` This is the intended Sim-to-Real outcome, not a verified zero-fall field result.
 
 ## Current status

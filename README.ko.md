@@ -10,6 +10,8 @@ FOOTHOLD는 험지 적응형 4족 보행 프로젝트를 위한 공통 시각·�
 
 English: **Find your next foothold.**
 
+프로젝트: [라이브 앱](https://app.foothold-project.dev) · [연구 기록](https://foothold-project.vercel.app) · [GitHub 조직](https://github.com/foothold-project) · 대표 저장소 [foothold-go2](https://github.com/foothold-project/foothold-go2)
+
 **TARGET VISION** — `시뮬레이터에서 천 번 넘어지고, 현장에서는 넘어지지 않는다.` 이는 목표로 하는 Sim-to-Real 결과이며, 현재 검증된 현장 무낙상 성과가 아닙니다.
 
 ## 현재 상태
